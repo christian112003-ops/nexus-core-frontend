@@ -1,0 +1,40 @@
+// src/styles/abstracts/_mixins.scss
+
+@mixin glass-panel {
+  background: rgba(30, 41, 59, 0.4); // Slate 800 with 40% opacity
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+@mixin subtle-glow($color: var(--accent-primary-dim)) {
+  box-shadow: 0 0 20px $color;
+}
+
+@mixin text-gradient($start, $end) {
+  background: linear-gradient(to right, $start, $end);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+@mixin custom-scrollbar {
+  &::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: var(--border-strong);
+    border-radius: 4px;
+    
+    &:hover {
+      background: var(--text-muted);
+    }
+  }
+}

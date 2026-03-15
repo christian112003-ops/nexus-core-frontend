@@ -1,0 +1,54 @@
+@import './styles/abstracts/tokens';
+@import './styles/abstracts/mixins';
+
+/* ─── Global Resets & Base Styles ────────────────────────────────────────── */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden; // App shell will handle scrolling inside
+  font-family: var(--font-family-sans);
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── Typography ─────────────────────────────────────────────────────────── */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text-primary);
+}
+
+p {
+  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+a {
+  color: var(--accent-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+
+  &:hover {
+    color: var(--accent-primary-hover);
+  }
+}
+
+/* ─── Global Scrollbar ───────────────────────────────────────────────────── */
+body {
+  @include custom-scrollbar;
+}
+
+/* ─── App Utility Classes ────────────────────────────────────────────────── */
+.text-gradient {
+  @include text-gradient(var(--accent-primary), var(--accent-info));
+}

@@ -1,0 +1,61 @@
+// src/styles/abstracts/_tokens.scss
+
+:root {
+  // ─── Colors: Premium Dark Theme ───────────────────────────────────────────
+  // Backgrounds (Deep Blues/Slates)
+  --bg-main: #020617;    // Slate 950 - Absolute background
+  --bg-surface: #0f172a; // Slate 900 - Cards and panels
+  --bg-elevated: #1e293b;// Slate 800 - Hover states, popovers
+  
+  // Text
+  --text-primary: #f8fafc;   // Slate 50
+  --text-secondary: #94a3b8; // Slate 400
+  --text-muted: #64748b;     // Slate 500
+
+  // Accents & Semantic
+  --accent-primary: #3b82f6; // Blue 500 (Primary Brand)
+  --accent-primary-hover: #2563eb; // Blue 600
+  --accent-primary-dim: rgba(59, 130, 246, 0.15); // For badges/glows
+
+  --accent-success: #10b981; // Emerald 500
+  --accent-success-dim: rgba(16, 185, 129, 0.15);
+
+  --accent-warning: #f59e0b; // Amber 500
+  --accent-warning-dim: rgba(245, 158, 11, 0.15);
+
+  --accent-danger: #ef4444;  // Red 500
+  --accent-danger-dim: rgba(239, 68, 68, 0.15);
+
+  --accent-info: #06b6d4;    // Cyan 500
+  --accent-info-dim: rgba(6, 182, 212, 0.15);
+
+  // Borders & Dividers
+  --border-subtle: #1e293b;  // Slate 800
+  --border-strong: #334155;  // Slate 700
+
+  // ─── Typography ──────────────────────────────────────────────────────────
+  --font-family-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-family-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+
+  // ─── Effects & Geometry ──────────────────────────────────────────────────
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.5);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.5), 0 2px 4px -2px rgb(0 0 0 / 0.5);
+  --shadow-glow: 0 0 15px var(--accent-primary-dim);
+
+  // Glassmorphism Blur
+  --glass-blur: blur(12px);
+
+  // Transitions
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
